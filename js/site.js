@@ -566,16 +566,27 @@
     aviso.append(texto, acoes);
 
     function posicionar() {
-      // No celular, fica logo acima da barra de abas (e do círculo do mapa)
+      // No celular, fica logo acima da barra de abas (e do círculo do mapa).
+      // Conta a partir do topo da tela: a altura da janela do navegador pode
+      // incluir uma barra de endereço escondida no app instalado.
       var topo = topoDaBarra();
-      var altura = topo === null ? 0 : window.innerHeight - topo;
-      aviso.style.bottom = Math.round(Math.max(0, altura) + 8) + "px";
+      if (topo === null) {
+        aviso.style.top = "";
+        aviso.style.bottom = "8px";
+        return;
+      }
+      aviso.style.bottom = "auto";
+      aviso.style.top = Math.round(Math.max(8, topo - 8 - aviso.offsetHeight)) + "px";
     }
+
+    // Preso pelo topo, o aviso se reposiciona se o texto mudar de altura (ex.: a fonte carregou)
+    var observador = "ResizeObserver" in window ? new ResizeObserver(posicionar) : null;
 
     entendi.addEventListener("click", function () {
       try { window.localStorage.setItem(CHAVE, "1"); } catch (e) { /* segue */ }
       aviso.remove();
       window.removeEventListener("resize", posicionar);
+      if (observador) observador.disconnect();
     });
     ver.addEventListener("click", function () {
       if (/privacidade\.html$/.test(location.pathname)) {
@@ -588,6 +599,7 @@
     document.body.appendChild(aviso);
     posicionar();
     window.addEventListener("resize", posicionar);
+    if (observador) observador.observe(aviso);
   })();
 
   window.ColetaSite = Object.freeze({ topoDaBarra: topoDaBarra, irPara: irPara, abrirPolitica: abrirPolitica, abrirDocumento: abrirDocumento, abrirBusca: abrirBusca, noApp: noApp });

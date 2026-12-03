@@ -34,7 +34,10 @@ var ESSENCIAIS = [
 self.addEventListener("install", function (e) {
   e.waitUntil(
     caches.open(VERSAO)
-      .then(function (cache) { return cache.addAll(ESSENCIAIS); })
+      // no-cache: confere com o servidor, para não guardar uma cópia velha do navegador
+      .then(function (cache) {
+        return cache.addAll(ESSENCIAIS.map(function (u) { return new Request(u, { cache: "no-cache" }); }));
+      })
       .then(function () { return self.skipWaiting(); })
   );
 });
@@ -85,7 +88,7 @@ self.addEventListener("fetch", function (e) {
   e.respondWith(
     caches.open(VERSAO).then(function (cache) {
       return cache.match(pedido).then(function (guardada) {
-        var daRede = fetch(pedido).then(function (resposta) {
+        var daRede = fetch(new Request(pedido, { cache: "no-cache" })).then(function (resposta) {
           if (resposta.ok && resposta.type === "basic") cache.put(pedido, resposta.clone());
           return resposta;
         }).catch(function () { return guardada; });
