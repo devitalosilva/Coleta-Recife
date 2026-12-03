@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Política de segurança (CSP): só scripts, estilos e fontes do próprio site.
+       Nenhum script escrito dentro do HTML roda. Detalhes no README (Segurança). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; frame-src 'none'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Coleta Recife: coleta seletiva e pontos críticos no Recife</title>
+  <meta name="description" content="Veja o dia da coleta seletiva na sua rua, aprenda a separar o lixo e relate pontos de lixo acumulado no Recife.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{SITE_URL}}">
+  <meta name="theme-color" content="#3B9759">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Coleta Recife">
+  <meta property="og:title" content="Coleta Recife: coleta seletiva e pontos críticos no Recife">
+  <meta property="og:description" content="Veja o dia da coleta seletiva na sua rua, aprenda a separar o lixo e relate pontos de lixo acumulado no Recife.">
+  <meta property="og:url" content="{{SITE_URL}}">
+  <meta property="og:image" content="{{SITE_URL}}imagens/og-coleta-recife.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Coleta Recife: coleta seletiva, descarte certo e pontos críticos no Recife">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Coleta Recife: coleta seletiva e pontos críticos no Recife">
+  <meta name="twitter:description" content="Veja o dia da coleta seletiva na sua rua, aprenda a separar o lixo e relate pontos de lixo acumulado no Recife.">
+  <meta name="twitter:image" content="{{SITE_URL}}imagens/og-coleta-recife.jpg">
+  <meta name="twitter:image:alt" content="Coleta Recife: coleta seletiva, descarte certo e pontos críticos no Recife">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="imagens/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="imagens/app/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Coleta Recife">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preload" href="fontes/nunito-latin-variavel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="imagens/banner-coleta-recife.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/protecao.js"></script>
+  <script src="js/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "{{SITE_URL}}#organizacao",
+        "name": "Coleta Recife",
+        "url": "{{SITE_URL}}",
+        "logo": "{{SITE_URL}}imagens/apple-touch-icon.png",
+        "description": "Projeto acadêmico independente que ajuda moradores do Recife na coleta seletiva, no descarte certo do lixo e no relato de pontos críticos.",
+        "areaServed": {
+          "@type": "City",
+          "name": "Recife"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{SITE_URL}}#site",
+        "name": "Coleta Recife",
+        "url": "{{SITE_URL}}",
+        "description": "Veja o dia da coleta seletiva na sua rua, aprenda a separar o lixo e relate pontos de lixo acumulado no Recife.",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "{{SITE_URL}}#organizacao"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="inicio">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ic-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="ic-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.6"/><path d="M12 2.5V6M12 18v3.5M2.5 12H6M18 12h3.5"/></symbol>
+    <symbol id="ic-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="ic-voltar" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="ic-avancar" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="ic-sobre" viewBox="0 0 24 24"><circle cx="8" cy="8.5" r="3"/><circle cx="16.5" cy="8.5" r="2.5"/><path d="M2.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M14 14.3c.8-.4 1.6-.6 2.5-.6 2.3 0 4.2 1.5 4.8 4.3"/></symbol>
+    <symbol id="ic-atuacao" viewBox="0 0 24 24"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3.2v2.8h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="ic-blog" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></symbol>
+    <symbol id="ic-suporte" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.6"/><path d="M12 16.8v.1"/></symbol>
+    <symbol id="ic-perfil" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c1-3.4 3.7-5.2 7-5.2s6 1.8 7 5.2"/></symbol>
+    <symbol id="ic-telefone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.8l1.4 4-2 1.5a11 11 0 0 0 6.2 6.2l1.5-2 4 1.4v2.8a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+    <symbol id="ic-conversa" viewBox="0 0 24 24"><path d="M4 18.5l1.2-3.6A7.5 7.5 0 1 1 8.4 18z"/></symbol>
+    <symbol id="ic-externo" viewBox="0 0 24 24"><path d="M13.5 4.5h6v6M19.5 4.5l-8 8M17 14v4.5a1 1 0 0 1-1 1H5.5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1H10"/></symbol>
+    <symbol id="ic-escudo" viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-3 7.6-7 9-4-1.4-7-4.7-7-9V6.3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="ic-olho" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="ic-olho-fechado" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.7 10.7 0 0 1 12 5c6.4 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.2M6.6 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7c1.8 0 3.4-.5 4.8-1.3"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="ic-traco" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
+    <symbol id="ic-instalar" viewBox="0 0 24 24"><path d="M12 4v10.5M7.5 10l4.5 4.5 4.5-4.5M5 19.5h14"/></symbol>
+    <symbol id="ic-abaixo" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></symbol>
+    <symbol id="ic-mapa" viewBox="0 0 24 24"><path d="M3.5 6.5L9 4.5l6 2 5.5-2v13l-5.5 2-6-2-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></symbol>
+  </svg>
+
+  <header class="topo">
+    <div class="menu">
+      <div class="logo">
+        <a href="index.html" aria-label="Coleta Recife, página inicial">COLETA <span>RECIFE</span></a>
+      </div>
+
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-botao-icone" aria-hidden="true"></span>
+        <span class="menu-botao-texto">Menu</span>
+      </button>
+
+      <nav id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="quemsomos.html">QUEM SOMOS</a></li>
+          <li><a href="oquefazemos.html">O QUE FAZEMOS</a></li>
+          <li><a href="blog.html">BLOG</a></li>
+          <li><a href="suporte.html">SUPORTE</a></li>
+          <li><a href="perfil.html">PERFIL</a></li>
+        </ul>
+      </nav>
+
+      <button class="busca-botao" type="button" data-abrir-busca aria-haspopup="dialog" aria-label="Buscar no site">
+        <svg class="ic" aria-hidden="true"><use href="#ic-busca"></use></svg><span class="busca-botao-texto" aria-hidden="true">Buscar no site</span>
+      </button>
+
+      <!-- Só no celular: o Perfil sai da barra de baixo e fica aqui, ao lado da lupa -->
+      <a class="perfil-atalho" href="perfil.html"><svg class="ic" aria-hidden="true"><use href="#ic-perfil"></use></svg><span class="visualmente-oculto">Perfil</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <div class="telas-bloco" data-telas>
+      <nav class="telas-nav" aria-label="Partes desta página">
+        <a href="#objetivo">Objetivo</a>
+        <a href="#como-ajudamos">Como ajudamos</a>
+        <a href="#sobre-projeto">Sobre o projeto</a>
+      </nav>
+      <div class="telas">
+        <section class="tela" id="objetivo" aria-labelledby="titulo-objetivo">
+          <h1 class="visualmente-oculto">Coleta Recife: projeto de limpeza e reciclagem urbanas</h1>
+          <div class="banner">
+            <img src="imagens/banner-coleta-recife.webp" width="1460" height="530" fetchpriority="high"
+              loading="eager" decoding="sync" alt="Logotipo do Coleta Recife: projeto de limpeza e reciclagem urbanas">
+          </div>
+          <div class="container titulo">
+            <h2 id="titulo-objetivo">Nosso objetivo</h2>
+            <div class="rota" aria-hidden="true"></div>
+            <p>Ajudar quem mora no Recife a acertar o dia da coleta, separar melhor o lixo de casa e avisar
+              onde ele se acumula na rua. Os avisos viram um retrato dos pontos críticos da cidade, sem expor
+              quem os enviou.</p>
+          </div>
+        </section>
+        <section class="tela" id="como-ajudamos" aria-labelledby="titulo-ajudamos">
+          <div class="container">
+            <h2 id="titulo-ajudamos" class="visualmente-oculto">Como ajudamos</h2>
+            <ul class="cartoes">
+              <li class="cartao">
+                <img src="imagens/reserva.svg" data-src="imagens/pessoas.webp" width="300" height="148" alt="" class="lazy" decoding="async"><noscript><img src="imagens/pessoas.webp" width="300" height="148" alt=""></noscript>
+                <div class="cartao-texto">
+                  <h3>Moradores</h3>
+                  <p>Veja em que dias o caminhão da coleta seletiva passa na sua rua.</p>
+                  <a href="quemsomos.html#mapa">Abrir o mapa da coleta</a>
+                </div>
+              </li>
+              <li class="cartao">
+                <img src="imagens/reserva.svg" data-src="imagens/caminhao.webp" width="300" height="168" alt="" class="lazy" decoding="async"><noscript><img src="imagens/caminhao.webp" width="300" height="168" alt=""></noscript>
+                <div class="cartao-texto">
+                  <h3>Coleta</h3>
+                  <p>Aprenda a separar o lixo e descubra para onde levar entulho, pilha e óleo.</p>
+                  <a href="blog.html">Ler os guias de descarte</a>
+                </div>
+              </li>
+              <li class="cartao">
+                <img src="imagens/reserva.svg" data-src="imagens/cidade.webp" width="240" height="270" alt="" class="lazy" decoding="async"><noscript><img src="imagens/cidade.webp" width="240" height="270" alt=""></noscript>
+                <div class="cartao-texto">
+                  <h3>Cidade</h3>
+                  <p>Viu lixo acumulado ou entulho na calçada? Conte para a gente onde foi.</p>
+                  <a href="perfil.html#relatar">Relatar um ponto crítico</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="tela sobre-projeto" id="sobre-projeto" aria-labelledby="titulo-sobre">
+          <div class="container">
+            <a class="botao-cta" href="perfil.html#relatar">Relatar ponto crítico</a>
+            <h2 id="titulo-sobre" class="titulo-secao">Sobre o projeto</h2>
+            <div class="rota" aria-hidden="true"></div>
+            <p class="texto-grande">Aqui você consulta o mapa da coleta seletiva e aprende a descartar cada material.
+              Quando encontrar lixo acumulado na rua, pode relatar o ponto pelo seu perfil.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Barra de navegação do celular (aparece só em telas pequenas) -->
+  <nav class="abas-app" aria-label="Navegação do celular">
+    <a href="quemsomos.html"><svg class="ic" aria-hidden="true"><use href="#ic-sobre"></use></svg><span>Sobre</span></a>
+    <a href="oquefazemos.html"><svg class="ic" aria-hidden="true"><use href="#ic-atuacao"></use></svg><span>Atuação</span></a>
+    <a class="abas-centro" href="mapa.html"><span class="abas-centro-circulo"><svg class="ic" aria-hidden="true"><use href="#ic-mapa"></use></svg></span><span class="visualmente-oculto">Mapa da coleta</span></a>
+    <a href="blog.html"><svg class="ic" aria-hidden="true"><use href="#ic-blog"></use></svg><span>Blog</span></a>
+    <a href="suporte.html"><svg class="ic" aria-hidden="true"><use href="#ic-suporte"></use></svg><span>Suporte</span></a>
+  </nav>
+
+  <footer class="rodape">
+    <p class="rodape-marca">COLETA<span>RECIFE</span></p>
+    <nav aria-label="Rodapé">
+      <ul>
+        <li><a href="privacidade.html" data-politica>Política de privacidade</a></li>
+        <li><a href="termos.html" data-politica>Termos de uso</a></li>
+        <li><a href="suporte.html#canais">Contatos da Prefeitura</a></li>
+        <li><a href="blog.html">Guias de descarte</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 COLETA RECIFE. Todos os direitos reservados.</p>
+    <p class="rodape-nota">Projeto acadêmico independente. A limpeza urbana do Recife é feita pela Prefeitura, por meio da Emlurb.</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Coleta Recife",
+  "short_name": "Coleta Recife",
+  "description": "Veja o dia da coleta seletiva na sua rua, aprenda a separar o lixo e relate pontos de lixo acumulado no Recife.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3B9759",
+  "theme_color": "#3B9759",
+  "categories": ["utilities", "lifestyle", "education"],
+  "icons": [
+    { "src": "imagens/app/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "imagens/app/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "imagens/app/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "imagens/app/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Relatar ponto crítico", "short_name": "Relatar", "url": "./perfil.html#relatar", "icons": [{ "src": "imagens/app/icone-192.png", "sizes": "192x192" }] },
+    { "name": "Mapa da coleta seletiva", "short_name": "Mapa", "url": "./quemsomos.html#mapa", "icons": [{ "src": "imagens/app/icone-192.png", "sizes": "192x192" }] }
+  ]
+}

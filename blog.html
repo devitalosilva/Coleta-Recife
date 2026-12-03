@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Política de segurança (CSP): só scripts, estilos e fontes do próprio site.
+       Nenhum script escrito dentro do HTML roda. Detalhes no README (Segurança). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; frame-src 'none'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Blog | Coleta Recife</title>
+  <meta name="description" content="Guias curtos: como separar o lixo, as cores da coleta seletiva e onde descartar entulho, pilhas e óleo no Recife.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{SITE_URL}}blog.html">
+  <meta name="theme-color" content="#3B9759">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Coleta Recife">
+  <meta property="og:title" content="Blog | Coleta Recife">
+  <meta property="og:description" content="Guias curtos: como separar o lixo, as cores da coleta seletiva e onde descartar entulho, pilhas e óleo no Recife.">
+  <meta property="og:url" content="{{SITE_URL}}blog.html">
+  <meta property="og:image" content="{{SITE_URL}}imagens/og-coleta-recife.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Coleta Recife: coleta seletiva, descarte certo e pontos críticos no Recife">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blog | Coleta Recife">
+  <meta name="twitter:description" content="Guias curtos: como separar o lixo, as cores da coleta seletiva e onde descartar entulho, pilhas e óleo no Recife.">
+  <meta name="twitter:image" content="{{SITE_URL}}imagens/og-coleta-recife.jpg">
+  <meta name="twitter:image:alt" content="Coleta Recife: coleta seletiva, descarte certo e pontos críticos no Recife">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="imagens/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="imagens/app/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Coleta Recife">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preload" href="fontes/nunito-latin-variavel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/protecao.js"></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/blog.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Blog do Coleta Recife",
+    "url": "{{SITE_URL}}blog.html",
+    "inLanguage": "pt-BR",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Coleta Recife",
+      "url": "{{SITE_URL}}"
+    },
+    "blogPost": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Como separar o lixo de casa",
+        "description": "Recicláveis secos, orgânicos e rejeitos. Com três grupos você resolve quase tudo.",
+        "url": "{{SITE_URL}}blog.html#separar-o-lixo",
+        "inLanguage": "pt-BR",
+        "author": {
+          "@type": "Organization",
+          "name": "Coleta Recife"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "As cores da coleta seletiva",
+        "description": "Que lixeira recebe o quê, de acordo com a Resolução Conama nº 275/2001.",
+        "url": "{{SITE_URL}}blog.html#cores-da-coleta",
+        "inLanguage": "pt-BR",
+        "author": {
+          "@type": "Organization",
+          "name": "Coleta Recife"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Onde descartar o que o caminhão não leva",
+        "description": "Ecoestações, PEVs e o destino certo de pilhas, óleo e remédios.",
+        "url": "{{SITE_URL}}blog.html#onde-descartar",
+        "inLanguage": "pt-BR",
+        "author": {
+          "@type": "Organization",
+          "name": "Coleta Recife"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Por que o lixo na rua vira problema de todos",
+        "description": "Bueiro entupido, água parada e rato. E como avisar sobre um ponto crítico.",
+        "url": "{{SITE_URL}}blog.html#pontos-criticos",
+        "inLanguage": "pt-BR",
+        "author": {
+          "@type": "Organization",
+          "name": "Coleta Recife"
+        }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Coleta seletiva porta a porta no Recife",
+        "description": "Como saber se sua rua está na rota e como se cadastrar.",
+        "url": "{{SITE_URL}}blog.html#coleta-seletiva-recife",
+        "inLanguage": "pt-BR",
+        "author": {
+          "@type": "Organization",
+          "name": "Coleta Recife"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="interna">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ic-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="ic-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.6"/><path d="M12 2.5V6M12 18v3.5M2.5 12H6M18 12h3.5"/></symbol>
+    <symbol id="ic-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="ic-voltar" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="ic-avancar" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="ic-sobre" viewBox="0 0 24 24"><circle cx="8" cy="8.5" r="3"/><circle cx="16.5" cy="8.5" r="2.5"/><path d="M2.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M14 14.3c.8-.4 1.6-.6 2.5-.6 2.3 0 4.2 1.5 4.8 4.3"/></symbol>
+    <symbol id="ic-atuacao" viewBox="0 0 24 24"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3.2v2.8h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="ic-blog" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></symbol>
+    <symbol id="ic-suporte" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.6"/><path d="M12 16.8v.1"/></symbol>
+    <symbol id="ic-perfil" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c1-3.4 3.7-5.2 7-5.2s6 1.8 7 5.2"/></symbol>
+    <symbol id="ic-telefone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.8l1.4 4-2 1.5a11 11 0 0 0 6.2 6.2l1.5-2 4 1.4v2.8a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+    <symbol id="ic-conversa" viewBox="0 0 24 24"><path d="M4 18.5l1.2-3.6A7.5 7.5 0 1 1 8.4 18z"/></symbol>
+    <symbol id="ic-externo" viewBox="0 0 24 24"><path d="M13.5 4.5h6v6M19.5 4.5l-8 8M17 14v4.5a1 1 0 0 1-1 1H5.5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1H10"/></symbol>
+    <symbol id="ic-escudo" viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-3 7.6-7 9-4-1.4-7-4.7-7-9V6.3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="ic-olho" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="ic-olho-fechado" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.7 10.7 0 0 1 12 5c6.4 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.2M6.6 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7c1.8 0 3.4-.5 4.8-1.3"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="ic-traco" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
+    <symbol id="ic-instalar" viewBox="0 0 24 24"><path d="M12 4v10.5M7.5 10l4.5 4.5 4.5-4.5M5 19.5h14"/></symbol>
+    <symbol id="ic-abaixo" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></symbol>
+    <symbol id="ic-mapa" viewBox="0 0 24 24"><path d="M3.5 6.5L9 4.5l6 2 5.5-2v13l-5.5 2-6-2-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></symbol>
+  </svg>
+
+  <header class="topo">
+    <div class="menu">
+      <div class="logo">
+        <a href="index.html" aria-label="Coleta Recife, página inicial">COLETA <span>RECIFE</span></a>
+      </div>
+
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-botao-icone" aria-hidden="true"></span>
+        <span class="menu-botao-texto">Menu</span>
+      </button>
+
+      <nav id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="quemsomos.html">QUEM SOMOS</a></li>
+          <li><a href="oquefazemos.html">O QUE FAZEMOS</a></li>
+          <li><a href="blog.html" aria-current="page">BLOG</a></li>
+          <li><a href="suporte.html">SUPORTE</a></li>
+          <li><a href="perfil.html">PERFIL</a></li>
+        </ul>
+      </nav>
+
+      <button class="busca-botao" type="button" data-abrir-busca aria-haspopup="dialog" aria-label="Buscar no site">
+        <svg class="ic" aria-hidden="true"><use href="#ic-busca"></use></svg><span class="busca-botao-texto" aria-hidden="true">Buscar no site</span>
+      </button>
+
+      <!-- Só no celular: o Perfil sai da barra de baixo e fica aqui, ao lado da lupa -->
+      <a class="perfil-atalho" href="perfil.html"><svg class="ic" aria-hidden="true"><use href="#ic-perfil"></use></svg><span class="visualmente-oculto">Perfil</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <div class="faixa-titulo">
+      <nav class="trilha" aria-label="Você está em">
+        <ol>
+          <li><a href="index.html"><svg class="ic trilha-volta" aria-hidden="true"><use href="#ic-voltar"></use></svg>Início</a></li>
+          <li><span aria-current="page">Blog</span></li>
+        </ol>
+      </nav>
+      <h1>Blog</h1>
+      <p>Guias curtos para separar o lixo e descartar cada coisa no lugar certo.</p>
+      <div class="rota" aria-hidden="true"></div>
+    </div>
+    <div class="telas-bloco" data-telas>
+      <div class="telas">
+        <section class="tela" id="artigos" aria-labelledby="titulo-artigos">
+          <div class="container estreito">
+            <h2 id="titulo-artigos" class="visualmente-oculto">Artigos</h2>
+            <ul class="lista-artigos">
+              <li>
+                <a class="artigo-cartao" href="#separar-o-lixo" data-artigo="separar-o-lixo">
+                  <span class="artigo-categoria">Separação em casa</span>
+                  <span class="artigo-titulo">Como separar o lixo de casa</span>
+                  <span class="artigo-resumo">Recicláveis secos, orgânicos e rejeitos. Com três grupos você resolve quase tudo.</span>
+                  <span class="artigo-ler" aria-hidden="true">Ler <svg class="ic" aria-hidden="true"><use href="#ic-avancar"></use></svg></span>
+                </a>
+              </li>
+              <li>
+                <a class="artigo-cartao" href="#cores-da-coleta" data-artigo="cores-da-coleta">
+                  <span class="artigo-categoria">Coleta seletiva</span>
+                  <span class="artigo-titulo">As cores da coleta seletiva</span>
+                  <span class="artigo-resumo">Que lixeira recebe o quê, de acordo com a Resolução Conama nº 275/2001.</span>
+                  <span class="artigo-ler" aria-hidden="true">Ler <svg class="ic" aria-hidden="true"><use href="#ic-avancar"></use></svg></span>
+                </a>
+              </li>
+              <li>
+                <a class="artigo-cartao" href="#onde-descartar" data-artigo="onde-descartar">
+                  <span class="artigo-categoria">Descarte</span>
+                  <span class="artigo-titulo">Onde descartar o que o caminhão não leva</span>
+                  <span class="artigo-resumo">Ecoestações, PEVs e o destino certo de pilhas, óleo e remédios.</span>
+                  <span class="artigo-ler" aria-hidden="true">Ler <svg class="ic" aria-hidden="true"><use href="#ic-avancar"></use></svg></span>
+                </a>
+              </li>
+              <li>
+                <a class="artigo-cartao" href="#pontos-criticos" data-artigo="pontos-criticos">
+                  <span class="artigo-categoria">Pontos críticos</span>
+                  <span class="artigo-titulo">Por que o lixo na rua vira problema de todos</span>
+                  <span class="artigo-resumo">Bueiro entupido, água parada e rato. E como avisar sobre um ponto crítico.</span>
+                  <span class="artigo-ler" aria-hidden="true">Ler <svg class="ic" aria-hidden="true"><use href="#ic-avancar"></use></svg></span>
+                </a>
+              </li>
+              <li>
+                <a class="artigo-cartao" href="#coleta-seletiva-recife" data-artigo="coleta-seletiva-recife">
+                  <span class="artigo-categoria">Coleta seletiva</span>
+                  <span class="artigo-titulo">Coleta seletiva porta a porta no Recife</span>
+                  <span class="artigo-resumo">Como saber se sua rua está na rota e como se cadastrar.</span>
+                  <span class="artigo-ler" aria-hidden="true">Ler <svg class="ic" aria-hidden="true"><use href="#ic-avancar"></use></svg></span>
+                </a>
+              </li>
+            </ul>
+            <div class="artigos-completos">
+          <article class="painel artigo" id="separar-o-lixo" aria-labelledby="art-separar-o-lixo">
+            <header class="artigo-cabecalho">
+              <p class="categoria">Separação em casa</p>
+              <h2 id="art-separar-o-lixo">Como separar o lixo de casa</h2>
+            </header>
+            <div class="artigo-corpo">
+            <p>Ninguém precisa de cinco lixeiras na cozinha. Para a coleta funcionar, separe o lixo em três grupos e
+              mantenha os recicláveis limpos e secos.</p>
+            <h3>Recicláveis secos</h3>
+            <p>Papel, papelão, plástico, metal e vidro. Entram aqui caixas de leite, garrafas PET, potes de margarina,
+              latas, jornais e potes de vidro.</p>
+            <ul>
+              <li>Tire o resto de comida com uma passada de água. Serve a que sobrou da louça.</li>
+              <li>Deixe secar antes de juntar com o resto.</li>
+              <li>Desmonte as caixas para ocuparem menos espaço.</li>
+              <li>Embrulhe vidro quebrado em jornal e escreva "vidro" por fora. Isso protege quem faz a coleta.</li>
+            </ul>
+            <h3>Orgânicos</h3>
+            <p>Restos de comida, cascas, borra de café, saquinhos de chá e folhas. Com espaço em casa, viram adubo numa
+              composteira. Sem espaço, vão no lixo comum.</p>
+            <h3>Rejeitos</h3>
+            <p>Papel higiênico e guardanapo usados, fraldas, absorventes, esponjas de louça, bitucas de cigarro, fita
+              adesiva e embalagens muito engorduradas. Vão no lixo comum, em saco bem fechado.</p>
+            <h3>E o que não cabe em nenhum grupo?</h3>
+            <p>Pilhas, lâmpadas, eletrônicos, óleo de cozinha, remédios e entulho têm destino próprio. O guia
+              <a href="#onde-descartar">Onde descartar o que o caminhão não leva</a> mostra para onde levar.</p>
+            </div>
+            <a class="voltar-topo" href="#artigos">Voltar à lista de artigos</a>
+          </article>
+          <article class="painel artigo" id="cores-da-coleta" aria-labelledby="art-cores-da-coleta">
+            <header class="artigo-cabecalho">
+              <p class="categoria">Coleta seletiva</p>
+              <h2 id="art-cores-da-coleta">As cores da coleta seletiva</h2>
+            </header>
+            <div class="artigo-corpo">
+            <p>As cores das lixeiras seguem a Resolução nº 275/2001 do Conselho Nacional do Meio Ambiente (Conama). O
+              padrão aparece em escolas, praças, empresas e em muitos Pontos de Entrega Voluntária (PEVs).</p>
+            <table class="tabela-cores">
+              <caption class="visualmente-oculto">Cores das lixeiras e o material de cada uma</caption>
+              <thead>
+                <tr><th scope="col">Cor</th><th scope="col">Material</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="amostra azul" aria-hidden="true"></span>Azul</td><td>Papel e papelão</td></tr>
+                <tr><td><span class="amostra vermelho" aria-hidden="true"></span>Vermelho</td><td>Plástico</td></tr>
+                <tr><td><span class="amostra verde" aria-hidden="true"></span>Verde</td><td>Vidro</td></tr>
+                <tr><td><span class="amostra amarelo" aria-hidden="true"></span>Amarelo</td><td>Metal</td></tr>
+                <tr><td><span class="amostra preto" aria-hidden="true"></span>Preto</td><td>Madeira</td></tr>
+                <tr><td><span class="amostra laranja" aria-hidden="true"></span>Laranja</td><td>Resíduos perigosos, como pilhas e baterias</td></tr>
+                <tr><td><span class="amostra branco" aria-hidden="true"></span>Branco</td><td>Resíduos de serviços de saúde</td></tr>
+                <tr><td><span class="amostra roxo" aria-hidden="true"></span>Roxo</td><td>Resíduos radioativos</td></tr>
+                <tr><td><span class="amostra marrom" aria-hidden="true"></span>Marrom</td><td>Resíduos orgânicos</td></tr>
+                <tr><td><span class="amostra cinza" aria-hidden="true"></span>Cinza</td><td>Lixo não reciclável, misturado ou contaminado</td></tr>
+              </tbody>
+            </table>
+            <p>Em casa, basta separar os recicláveis secos do lixo comum. Na coleta seletiva, os recicláveis podem ir
+              juntos no mesmo saco. A separação por tipo acontece depois, nas cooperativas de catadores.</p>
+            <p class="fonte">Fonte: Resolução Conama nº 275, de 25 de abril de 2001.</p>
+            </div>
+            <a class="voltar-topo" href="#artigos">Voltar à lista de artigos</a>
+          </article>
+          <article class="painel artigo" id="onde-descartar" aria-labelledby="art-onde-descartar">
+            <header class="artigo-cabecalho">
+              <p class="categoria">Descarte</p>
+              <h2 id="art-onde-descartar">Onde descartar o que o caminhão não leva</h2>
+            </header>
+            <div class="artigo-corpo">
+            <p>O caminhão da coleta domiciliar leva o lixo do dia a dia. Volume grande e material perigoso seguem outro
+              caminho.</p>
+            <h3>Ecoestações</h3>
+            <p>Recebem de graça até 1 metro cúbico por dia de entulho de pequenas obras, móveis velhos, restos de poda e
+              recicláveis. Abrem de segunda a sábado, das 8h às 16h, menos nos feriados. Lixo hospitalar e industrial
+              não entra.</p>
+            <p>A Prefeitura também faz coleta agendada de móveis e entulho de pequenas obras. Até o dia marcado, o
+              material fica dentro do imóvel, sem bloquear calçada nem galeria. Veja como pedir no
+              <a href="https://recifelimpa.recife.pe.gov.br/" target="_blank" rel="noopener noreferrer">site do Recife Limpa</a>.</p>
+            <h3>PEVs, os Pontos de Entrega Voluntária</h3>
+            <p>São contêineres espalhados pela cidade para papel, papelão, plástico, metal e vidro. Também aceitam
+              eletrônicos pequenos, de uns 20 a 30 centímetros. Para achar o mais perto, use a busca
+              <a href="https://recifelimpa.recife.pe.gov.br/encontre-o-ponto-mais-perto-de-voce/" target="_blank" rel="noopener noreferrer">Encontre o ponto mais perto de você</a>,
+              do Recife Limpa.</p>
+            <h3>Pilhas, baterias, lâmpadas e eletrônicos</h3>
+            <p>A Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010) obriga fabricantes e lojas a receber esses
+              produtos de volta depois do uso. Procure os coletores em supermercados e em lojas de eletrônicos e de
+              material de construção. Pilha e bateria nunca vão no lixo comum.</p>
+            <h3>Óleo de cozinha</h3>
+            <p>Espere esfriar, guarde numa garrafa PET bem fechada e entregue num ponto de coleta de óleo. Na pia, ele
+              entope o encanamento e polui rios e canais.</p>
+            <h3>Remédios vencidos ou que sobraram</h3>
+            <p>Leve a uma farmácia com coletor de medicamentos. A devolução segue o Decreto federal nº 10.388, de 2020.</p>
+            <p class="fonte">Informações do programa Recife Limpa, da Prefeitura do Recife, conferidas em novembro de 2026.</p>
+            </div>
+            <a class="voltar-topo" href="#artigos">Voltar à lista de artigos</a>
+          </article>
+          <article class="painel artigo" id="pontos-criticos" aria-labelledby="art-pontos-criticos">
+            <header class="artigo-cabecalho">
+              <p class="categoria">Pontos críticos</p>
+              <h2 id="art-pontos-criticos">Por que o lixo na rua vira problema de todos</h2>
+            </header>
+            <div class="artigo-corpo">
+            <p>Ponto crítico é o lugar onde o lixo se acumula sempre: a esquina que virou depósito de entulho, o terreno
+              baldio cheio de sacos, a beira do canal tomada por garrafas.</p>
+            <h3>O que esse lixo causa</h3>
+            <ul>
+              <li>Entope bocas de lobo e canais, e os alagamentos pioram quando chove.</li>
+              <li>Junta água parada, onde o mosquito <i>Aedes aegypti</i>, transmissor da dengue, se reproduz.</li>
+              <li>Atrai ratos. A urina deles, levada pela água das enchentes, transmite leptospirose.</li>
+              <li>Chama mais descarte no mesmo lugar.</li>
+            </ul>
+            <h3>Como ajudar</h3>
+            <p>Quem tem conta no Coleta Recife relata o ponto em poucos segundos, pelo Perfil. Basta dizer o tipo do
+              problema, o bairro e uma referência da rua. Juntos, os relatos mostram onde o problema se repete.</p>
+            <p>Para pedir a remoção, fale também com a Prefeitura pela Central 156 ou pelo WhatsApp do Recife Limpa. Os
+              contatos estão no <a href="suporte.html#canais">Suporte</a>. Jogar lixo ou entulho na rua é proibido pelo
+              Código de Limpeza Urbana do Recife (Lei nº 19.026/2022).</p>
+            <p><a class="botao" href="perfil.html#relatar">Relatar ponto crítico</a></p>
+            </div>
+            <a class="voltar-topo" href="#artigos">Voltar à lista de artigos</a>
+          </article>
+          <article class="painel artigo" id="coleta-seletiva-recife" aria-labelledby="art-coleta-seletiva-recife">
+            <header class="artigo-cabecalho">
+              <p class="categoria">Coleta seletiva</p>
+              <h2 id="art-coleta-seletiva-recife">Coleta seletiva porta a porta no Recife</h2>
+            </header>
+            <div class="artigo-corpo">
+            <p>Na coleta seletiva porta a porta, um caminhão passa em dias e horários fixos e leva só os recicláveis. Ele
+              para apenas nos endereços cadastrados no programa.</p>
+            <ol>
+              <li>Consulte o <a href="quemsomos.html#mapa">mapa da coleta seletiva</a> para ver se sua rua está na rota.</li>
+              <li>Se estiver, <a href="https://recifelimpa.recife.pe.gov.br/cadastro-coleta-seletiva/" target="_blank" rel="noopener noreferrer">cadastre seu endereço</a> no site do Recife Limpa.</li>
+              <li>Separe os recicláveis limpos e secos num saco à parte e ponha na porta perto do horário da coleta.</li>
+              <li>Se a rua ficar fora da rota, leve os recicláveis a um PEV ou a uma Ecoestação.</li>
+            </ol>
+            <p>O que a coleta seletiva recolhe vai para cooperativas e associações de catadores reconhecidas pela
+              Prefeitura. Lá o material é separado e vendido para reciclagem. Separar bem também ajuda a renda dessas
+              famílias.</p>
+            <p class="fonte">Informações do programa Recife Limpa, da Prefeitura do Recife, conferidas em novembro de 2026.</p>
+            </div>
+            <a class="voltar-topo" href="#artigos">Voltar à lista de artigos</a>
+          </article>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Leitor de artigos (js/blog.js): no celular, o texto vira páginas que passam para o lado -->
+    <dialog class="janela janela-leitor" id="leitor" aria-labelledby="leitor-titulo">
+      <div class="janela-topo">
+        <p class="janela-trilha"><span>Blog</span> <span id="leitor-categoria"></span></p>
+        <button class="janela-fechar" type="button" data-fechar aria-label="Fechar o artigo"><svg class="ic" aria-hidden="true"><use href="#ic-fechar"></use></svg></button>
+      </div>
+      <h2 class="leitor-titulo" id="leitor-titulo">Artigo</h2>
+      <div class="leitor-paginas" id="leitor-paginas" tabindex="0" aria-label="Texto do artigo"></div>
+      <div class="leitor-controles">
+        <button class="botao botao-claro" type="button" id="leitor-anterior"><svg class="ic" aria-hidden="true"><use href="#ic-voltar"></use></svg><span>Anterior</span></button>
+        <span class="leitor-contador" id="leitor-contador" aria-live="polite"></span>
+        <button class="botao" type="button" id="leitor-proxima"><span>Próxima</span><svg class="ic" aria-hidden="true"><use href="#ic-avancar"></use></svg></button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- Barra de navegação do celular (aparece só em telas pequenas) -->
+  <nav class="abas-app" aria-label="Navegação do celular">
+    <a href="quemsomos.html"><svg class="ic" aria-hidden="true"><use href="#ic-sobre"></use></svg><span>Sobre</span></a>
+    <a href="oquefazemos.html"><svg class="ic" aria-hidden="true"><use href="#ic-atuacao"></use></svg><span>Atuação</span></a>
+    <a class="abas-centro" href="mapa.html"><span class="abas-centro-circulo"><svg class="ic" aria-hidden="true"><use href="#ic-mapa"></use></svg></span><span class="visualmente-oculto">Mapa da coleta</span></a>
+    <a href="blog.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#ic-blog"></use></svg><span>Blog</span></a>
+    <a href="suporte.html"><svg class="ic" aria-hidden="true"><use href="#ic-suporte"></use></svg><span>Suporte</span></a>
+  </nav>
+
+  <footer class="rodape">
+    <p class="rodape-marca">COLETA<span>RECIFE</span></p>
+    <nav aria-label="Rodapé">
+      <ul>
+        <li><a href="privacidade.html" data-politica>Política de privacidade</a></li>
+        <li><a href="termos.html" data-politica>Termos de uso</a></li>
+        <li><a href="suporte.html#canais">Contatos da Prefeitura</a></li>
+        <li><a href="blog.html">Guias de descarte</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 COLETA RECIFE. Todos os direitos reservados.</p>
+    <p class="rodape-nota">Projeto acadêmico independente. A limpeza urbana do Recife é feita pela Prefeitura, por meio da Emlurb.</p>
+  </footer>
+</body>
+
+</html>

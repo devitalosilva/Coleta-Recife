@@ -1,0 +1,20 @@
+/* Entra só no build de produção: impede selecionar o texto da página.
+   Campos de formulário e os contatos da Prefeitura continuam selecionáveis. */
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+input,
+textarea,
+select,
+[contenteditable],
+.canal-texto {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+img {
+  -webkit-user-drag: none;
+}

@@ -1,0 +1,30 @@
+{
+  "name": "coleta-recife",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site estático do Coleta Recife",
+  "scripts": {
+    "esqueleto": "esbuild src/skeleton.jsx --bundle --minify --format=iife --target=es2018 --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --legal-comments=external --outfile=js/skeleton.js",
+    "build": "npm run esqueleto && node scripts/build.mjs",
+    "servir": "node scripts/servir.mjs dist 8000"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "clean-css": "5.3.3",
+    "esbuild": "0.28.2",
+    "html-minifier-terser": "7.2.0",
+    "javascript-obfuscator": "5.11.0",
+    "terser": "5.51.4"
+  },
+  "overrides": {
+    "minimatch": "11.0.10",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#3B9759"/>
+  <path d="M256 456c-30-44-150-140-150-246a150 150 0 0 1 300 0c0 106-120 202-150 246z" fill="#013E5A"/>
+  <circle cx="256" cy="210" r="112" fill="#F8F9FA"/>
+  <!-- seta de reciclagem em volta -->
+  <path d="M168.5 248A96 96 0 0 1 216 123" fill="none" stroke="#0FC94D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M205 104l30 15-21 26z" fill="#0FC94D"/>
+  <path d="M343.5 172A96 96 0 0 1 296 297" fill="none" stroke="#0FC94D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M307 316l-30-15 21-26z" fill="#0FC94D"/>
+  <!-- coqueiro -->
+  <path d="M244 292c4-38 8-74 20-108" fill="none" stroke="#013E5A" stroke-width="15" stroke-linecap="round"/>
+  <path d="M264 184c-22-26-52-30-76-16 26-2 46 8 62 24z" fill="#3B9759"/>
+  <path d="M264 184c-30-6-56 6-66 30 18-14 40-20 62-16z" fill="#3B9759"/>
+  <path d="M264 184c20-28 52-36 78-24-26 2-48 12-66 30z" fill="#3B9759"/>
+  <path d="M264 184c32-4 56 12 62 38-16-16-38-24-60-22z" fill="#3B9759"/>
+  <path d="M264 184c-4-26 6-48 26-60-10 18-14 38-12 58z" fill="#3B9759"/>
+  <circle cx="258" cy="196" r="7" fill="#013E5A"/>
+  <circle cx="270" cy="197" r="7" fill="#013E5A"/>
+  <path d="M206 292h82" stroke="#3B9759" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Política de segurança (CSP): só scripts, estilos e fontes do próprio site.
+       Nenhum script escrito dentro do HTML roda. Detalhes no README (Segurança). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://lnqimmppbngcpmnixihn.supabase.co; frame-src 'none'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Suporte | Coleta Recife</title>
+  <meta name="description" content="Dúvidas frequentes, contatos da Prefeitura do Recife e um canal direto com a equipe do Coleta Recife.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{SITE_URL}}suporte.html">
+  <meta name="theme-color" content="#3B9759">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Coleta Recife">
+  <meta property="og:title" content="Suporte | Coleta Recife">
+  <meta property="og:description" content="Dúvidas frequentes, contatos da Prefeitura do Recife e um canal direto com a equipe do Coleta Recife.">
+  <meta property="og:url" content="{{SITE_URL}}suporte.html">
+  <meta property="og:image" content="{{SITE_URL}}imagens/og-coleta-recife.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Coleta Recife: coleta seletiva, descarte certo e pontos críticos no Recife">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Suporte | Coleta Recife">
+  <meta name="twitter:description" content="Dúvidas frequentes, contatos da Prefeitura do Recife e um canal direto com a equipe do Coleta Recife.">
+  <meta name="twitter:image" content="{{SITE_URL}}imagens/og-coleta-recife.jpg">
+  <meta name="twitter:image:alt" content="Coleta Recife: coleta seletiva, descarte certo e pontos críticos no Recife">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="imagens/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="imagens/app/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Coleta Recife">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preload" href="fontes/nunito-latin-variavel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="dns-prefetch" href="https://lnqimmppbngcpmnixihn.supabase.co">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/protecao.js"></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/suporte.js" data-supabase-sri="sha384-BWcjm9OdFth9TbhCxZPdm+gAOUMAzQy9nmTs12ioXdCcbVnJaPMn+fMUoQCLt60R" defer></script>
+</head>
+
+<body class="interna">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ic-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="ic-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.6"/><path d="M12 2.5V6M12 18v3.5M2.5 12H6M18 12h3.5"/></symbol>
+    <symbol id="ic-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="ic-voltar" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="ic-avancar" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="ic-sobre" viewBox="0 0 24 24"><circle cx="8" cy="8.5" r="3"/><circle cx="16.5" cy="8.5" r="2.5"/><path d="M2.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M14 14.3c.8-.4 1.6-.6 2.5-.6 2.3 0 4.2 1.5 4.8 4.3"/></symbol>
+    <symbol id="ic-atuacao" viewBox="0 0 24 24"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3.2v2.8h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="ic-blog" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></symbol>
+    <symbol id="ic-suporte" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.6"/><path d="M12 16.8v.1"/></symbol>
+    <symbol id="ic-perfil" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 19.5c1-3.4 3.7-5.2 7-5.2s6 1.8 7 5.2"/></symbol>
+    <symbol id="ic-telefone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.8l1.4 4-2 1.5a11 11 0 0 0 6.2 6.2l1.5-2 4 1.4v2.8a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+    <symbol id="ic-conversa" viewBox="0 0 24 24"><path d="M4 18.5l1.2-3.6A7.5 7.5 0 1 1 8.4 18z"/></symbol>
+    <symbol id="ic-externo" viewBox="0 0 24 24"><path d="M13.5 4.5h6v6M19.5 4.5l-8 8M17 14v4.5a1 1 0 0 1-1 1H5.5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1H10"/></symbol>
+    <symbol id="ic-escudo" viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-3 7.6-7 9-4-1.4-7-4.7-7-9V6.3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="ic-olho" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="ic-olho-fechado" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.7 10.7 0 0 1 12 5c6.4 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.2M6.6 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7c1.8 0 3.4-.5 4.8-1.3"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="ic-traco" viewBox="0 0 24 24"><path d="M6 12h12"/></symbol>
+    <symbol id="ic-instalar" viewBox="0 0 24 24"><path d="M12 4v10.5M7.5 10l4.5 4.5 4.5-4.5M5 19.5h14"/></symbol>
+    <symbol id="ic-abaixo" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></symbol>
+    <symbol id="ic-mapa" viewBox="0 0 24 24"><path d="M3.5 6.5L9 4.5l6 2 5.5-2v13l-5.5 2-6-2-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></symbol>
+  </svg>
+
+  <header class="topo">
+    <div class="menu">
+      <div class="logo">
+        <a href="index.html" aria-label="Coleta Recife, página inicial">COLETA <span>RECIFE</span></a>
+      </div>
+
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-botao-icone" aria-hidden="true"></span>
+        <span class="menu-botao-texto">Menu</span>
+      </button>
+
+      <nav id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="quemsomos.html">QUEM SOMOS</a></li>
+          <li><a href="oquefazemos.html">O QUE FAZEMOS</a></li>
+          <li><a href="blog.html">BLOG</a></li>
+          <li><a href="suporte.html" aria-current="page">SUPORTE</a></li>
+          <li><a href="perfil.html">PERFIL</a></li>
+        </ul>
+      </nav>
+
+      <button class="busca-botao" type="button" data-abrir-busca aria-haspopup="dialog" aria-label="Buscar no site">
+        <svg class="ic" aria-hidden="true"><use href="#ic-busca"></use></svg><span class="busca-botao-texto" aria-hidden="true">Buscar no site</span>
+      </button>
+
+      <!-- Só no celular: o Perfil sai da barra de baixo e fica aqui, ao lado da lupa -->
+      <a class="perfil-atalho" href="perfil.html"><svg class="ic" aria-hidden="true"><use href="#ic-perfil"></use></svg><span class="visualmente-oculto">Perfil</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <div class="faixa-titulo">
+      <nav class="trilha" aria-label="Você está em">
+        <ol>
+          <li><a href="index.html"><svg class="ic trilha-volta" aria-hidden="true"><use href="#ic-voltar"></use></svg>Início</a></li>
+          <li><span aria-current="page">Suporte</span></li>
+        </ol>
+      </nav>
+      <h1>Suporte</h1>
+      <p>Respostas rápidas, contatos da Prefeitura e um canal direto com a equipe.</p>
+      <div class="rota" aria-hidden="true"></div>
+    </div>
+    <nav class="atalhos container" aria-label="Atalhos do suporte">
+      <a href="#duvidas"><svg class="ic" aria-hidden="true"><use href="#ic-suporte"></use></svg><span><strong>Dúvidas frequentes</strong>Respostas rápidas</span></a>
+      <a href="#canais"><svg class="ic" aria-hidden="true"><use href="#ic-telefone"></use></svg><span><strong>Prefeitura</strong>156, WhatsApp e denúncias</span></a>
+      <a href="#fale-conosco"><svg class="ic" aria-hidden="true"><use href="#ic-conversa"></use></svg><span><strong>Fale com a equipe</strong>Mensagem pela sua conta</span></a>
+      <a href="privacidade.html" data-politica><svg class="ic" aria-hidden="true"><use href="#ic-escudo"></use></svg><span><strong>Privacidade</strong>Como cuidamos dos dados</span></a>
+    </nav>
+    <div class="telas-bloco suporte-grade" data-telas>
+      <nav class="telas-nav" aria-label="Partes desta página">
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#canais">Prefeitura</a>
+        <a href="#fale-conosco">Fale conosco</a>
+      </nav>
+      <div class="telas">
+        <section class="tela tela-compacta" id="duvidas" aria-labelledby="titulo-faq">
+          <div class="painel">
+            <h2 id="titulo-faq">Dúvidas frequentes</h2>
+            <div class="faq">
+              <details name="faq" id="faq-dia-coleta">
+                <summary>Como sei o dia da coleta na minha rua?</summary>
+                <div><p>Abra o <a href="quemsomos.html#mapa">mapa da coleta</a> e digite seu endereço ou toque na sua rua. Aparecem os dias e turnos da coleta domiciliar e da coleta seletiva, com os dados da Prefeitura.</p></div>
+              </details>
+              <details name="faq" id="faq-prefeitura">
+                <summary>O Coleta Recife é da Prefeitura?</summary>
+                <div><p>Não. É um projeto acadêmico independente, feito por estudantes. A limpeza urbana é da Prefeitura do Recife, pela Emlurb. Para pedir um serviço, use os <a href="#canais">contatos da Prefeitura</a>.</p></div>
+              </details>
+              <details name="faq" id="faq-relatar">
+                <summary>Como relato um ponto crítico?</summary>
+                <div><p>Entre na sua conta e abra <a href="perfil.html#relatar">Relatar</a>, no Perfil. Escolha o tipo do problema, o bairro e uma referência da rua. Depois acompanhe tudo em Meus relatos.</p></div>
+              </details>
+              <details name="faq" id="faq-caminhao">
+                <summary>O caminhão não passou. O que eu faço?</summary>
+                <div><p>Relate no Perfil com o tipo "A coleta não passou" e avise a Prefeitura pela Central 156 ou pelo WhatsApp do Recife Limpa. Eles registram o pedido.</p></div>
+              </details>
+              <details name="faq" id="faq-senha">
+                <summary>Esqueci minha senha</summary>
+                <div><p>No <a href="perfil.html">Perfil</a>, toque em "Esqueci minha senha" e informe seu e-mail. Mandamos um link para você criar outra. Abra o link no mesmo navegador em que fez o pedido.</p></div>
+              </details>
+              <details name="faq" id="faq-excluir">
+                <summary>Como apago minha conta?</summary>
+                <div><p>No Perfil, abra a parte Conta e toque em "Excluir conta". Pedimos sua senha para confirmar. A conta, os relatos e as mensagens são apagados de vez.</p></div>
+              </details>
+              <details name="faq" id="faq-dados">
+                <summary>Meus dados estão seguros?</summary>
+                <div><p>Estão. Pedimos só o necessário e a conexão é sempre criptografada. Só você vê seus relatos com o seu nome; nas análises, eles aparecem agrupados por bairro. Veja a <a href="privacidade.html" data-politica>política de privacidade</a>.</p></div>
+              </details>
+            </div>
+          </div>
+        </section>
+        <section class="tela tela-compacta" id="canais" aria-labelledby="titulo-canais">
+          <div class="painel">
+            <h2 id="titulo-canais">Contatos da Prefeitura</h2>
+            <p class="painel-intro">Para pedir limpeza, remoção de entulho ou avisar que a coleta falhou.</p>
+            <ul class="canais">
+              <li>
+                <span class="canal-icone"><svg class="ic" aria-hidden="true"><use href="#ic-telefone"></use></svg></span>
+                <span class="canal-texto"><strong>Central 156</strong>Limpeza urbana e remoção de entulho</span>
+                <a class="canal-acao" href="tel:156" aria-label="Ligar para a Central 156">Ligar</a>
+              </li>
+              <li>
+                <span class="canal-icone"><svg class="ic" aria-hidden="true"><use href="#ic-conversa"></use></svg></span>
+                <span class="canal-texto"><strong>WhatsApp Recife Limpa</strong>(81)&nbsp;9117-1407, para dúvidas de coleta e descarte</span>
+                <a class="canal-acao" href="https://wa.me/558191171407" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp do Recife Limpa">Conversar</a>
+              </li>
+              <li>
+                <span class="canal-icone"><svg class="ic" aria-hidden="true"><use href="#ic-externo"></use></svg></span>
+                <span class="canal-texto"><strong>Fale conosco do Recife Limpa</strong>Formulário no site oficial</span>
+                <a class="canal-acao" href="https://recifelimpa.recife.pe.gov.br/fale-conosco/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o formulário do Recife Limpa">Abrir</a>
+              </li>
+              <li>
+                <span class="canal-icone"><svg class="ic" aria-hidden="true"><use href="#ic-telefone"></use></svg></span>
+                <span class="canal-texto"><strong>Denúncia ambiental</strong>0800&nbsp;720&nbsp;4444, de segunda a sexta, das 8h às 17h, com pausa das 13h às 14h</span>
+                <a class="canal-acao" href="tel:08007204444" aria-label="Ligar para a denúncia ambiental">Ligar</a>
+              </li>
+            </ul>
+            <p class="fonte">Contatos conferidos nos sites da Prefeitura do Recife em novembro de 2026.</p>
+          </div>
+        </section>
+        <section class="tela tela-fale" id="fale-conosco" aria-labelledby="titulo-fale">
+          <div class="painel fale-painel">
+            <h2 id="titulo-fale">Fale com a equipe</h2>
+            <p class="painel-intro">Dúvidas sobre o site, problemas na conta, sugestões ou pedidos sobre seus dados.</p>
+            <noscript><p class="mensagem" data-tipo="erro">Para mandar mensagens, ative o JavaScript do navegador.</p></noscript>
+
+            <!-- Fica fechado até a pessoa tocar no botão -->
+            <button class="botao fale-abrir" type="button" id="abrir-fale" aria-expanded="false" aria-controls="fale-conteudo">
+              <svg class="ic" aria-hidden="true"><use href="#ic-conversa"></use></svg><span>Escrever para a equipe</span><svg class="ic fale-seta" aria-hidden="true"><use href="#ic-abaixo"></use></svg>
+            </button>
+
+            <div class="fale-conteudo" id="fale-conteudo" hidden>
+            <div class="carregando-bloco" id="suporte-carregando" data-esqueleto="formulario" data-rotulo="Conferindo sua sessão…"><p class="mensagem" role="status">Conferindo sua sessão…</p></div>
+
+            <div id="suporte-entrar" hidden>
+              <p>Entre na sua conta para mandar uma mensagem. A resposta chega no seu e-mail.</p>
+              <p><a class="botao" href="perfil.html">Entrar ou criar conta</a></p>
+            </div>
+
+            <form class="formulario" id="suporte-form" novalidate hidden>
+              <label class="campo">Assunto
+                <select name="assunto" required>
+                  <option value="duvida">Dúvida</option>
+                  <option value="problema_no_site">Problema no site ou na conta</option>
+                  <option value="sugestao">Sugestão</option>
+                  <option value="privacidade_dados">Privacidade e meus dados</option>
+                </select>
+              </label>
+              <label class="campo"><span class="campo-rotulo">Mensagem <span class="dica">sem dados de outras pessoas</span></span>
+                <textarea name="mensagem" rows="3" maxlength="1000" required aria-describedby="mensagem-contador"></textarea>
+                <span class="dica" id="mensagem-contador">0 de 1000 caracteres</span>
+              </label>
+              <div class="acoes">
+                <button class="botao" type="submit">Enviar mensagem</button>
+              </div>
+              <p class="dica aviso-dados">Usamos a mensagem só para responder você. Veja a <a href="privacidade.html" data-politica>política</a>.</p>
+              <p class="mensagem" id="suporte-msg" role="status" aria-live="polite"></p>
+            </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Barra de navegação do celular (aparece só em telas pequenas) -->
+  <nav class="abas-app" aria-label="Navegação do celular">
+    <a href="quemsomos.html"><svg class="ic" aria-hidden="true"><use href="#ic-sobre"></use></svg><span>Sobre</span></a>
+    <a href="oquefazemos.html"><svg class="ic" aria-hidden="true"><use href="#ic-atuacao"></use></svg><span>Atuação</span></a>
+    <a class="abas-centro" href="mapa.html"><span class="abas-centro-circulo"><svg class="ic" aria-hidden="true"><use href="#ic-mapa"></use></svg></span><span class="visualmente-oculto">Mapa da coleta</span></a>
+    <a href="blog.html"><svg class="ic" aria-hidden="true"><use href="#ic-blog"></use></svg><span>Blog</span></a>
+    <a href="suporte.html" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#ic-suporte"></use></svg><span>Suporte</span></a>
+  </nav>
+
+  <footer class="rodape">
+    <p class="rodape-marca">COLETA<span>RECIFE</span></p>
+    <nav aria-label="Rodapé">
+      <ul>
+        <li><a href="privacidade.html" data-politica>Política de privacidade</a></li>
+        <li><a href="termos.html" data-politica>Termos de uso</a></li>
+        <li><a href="suporte.html#canais">Contatos da Prefeitura</a></li>
+        <li><a href="blog.html">Guias de descarte</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 COLETA RECIFE. Todos os direitos reservados.</p>
+    <p class="rodape-nota">Projeto acadêmico independente. A limpeza urbana do Recife é feita pela Prefeitura, por meio da Emlurb.</p>
+  </footer>
+</body>
+
+</html>
